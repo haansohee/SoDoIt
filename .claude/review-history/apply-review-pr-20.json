@@ -1,0 +1,20 @@
+{
+  "pr_number": 20,
+  "repo": "haansohee/SoDoIt",
+  "branch": "feature/category-color-palette",
+  "last_applied_at": "2026-05-08T08:07:32Z",
+  "last_applied_commit": "dfdc858",
+  "reviewer_filter": "gemini-code-assist",
+  "applied_comments": [],
+  "skipped_comments": [
+    {
+      "id": 3207244146,
+      "path": "SoDoIt/Views/Category/Components/ColorPaletteView.swift",
+      "line": 18,
+      "verdict": "DISAGREE",
+      "category": "STYLE",
+      "summary": "presetColors 색상명을 String(localized:)로 감싸자는 i18n 제안 — 프로젝트 한국어 전용 방침 및 기존 코드베이스 일관성 이슈로 미반영, 답글로 사유 게시 (reply id: 3207304175)"
+    }
+  ],
+  "history": []
+}

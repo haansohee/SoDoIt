@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 180,
+            "command": "bash scripts/build-check.sh | tail -20"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "terminal-notifier -title 'SoDoIt' -message '작업 완료' >/dev/null 2>&1 & afplay /System/Library/Sounds/Ping.aiff >/dev/null 2>&1 &"
+          }
+        ]
+      }
+    ]
+  }
+}

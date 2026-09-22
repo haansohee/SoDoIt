@@ -1,0 +1,28 @@
+{
+  "pr_number": 25,
+  "repo": "haansohee/SoDoIt",
+  "branch": "fix/archive-missing-icon",
+  "last_applied_at": "2026-05-11T08:00:00Z",
+  "last_applied_commit": "3ff0041",
+  "reviewer_filter": "gemini-code-assist",
+  "applied_comments": [
+    {
+      "id": 3217044911,
+      "path": "SoDoIt.xcodeproj/project.pbxproj",
+      "line": 448,
+      "verdict": "AGREE",
+      "category": "REFACTOR",
+      "summary": "Debug 구성: INFOPLIST_KEY_CFBundleIconName을 하드코딩 'AppIcon' 대신 $(ASSETCATALOG_COMPILER_APPICON_NAME) 변수 참조로 변경 (reply id: 3217119683)"
+    },
+    {
+      "id": 3217044917,
+      "path": "SoDoIt.xcodeproj/project.pbxproj",
+      "line": 483,
+      "verdict": "AGREE",
+      "category": "REFACTOR",
+      "summary": "Release 구성: 동일 변경 적용 (reply id: 3217119848)"
+    }
+  ],
+  "skipped_comments": [],
+  "history": []
+}
