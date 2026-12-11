@@ -1,0 +1,45 @@
+{
+  "pr_number": 17,
+  "repo": "haansohee/SoDoIt",
+  "branch": "feature/ui-polish-animations",
+  "last_applied_at": "2026-04-16T17:05:00Z",
+  "last_applied_commit": "709eb70",
+  "reviewer_filter": "gemini-code-assist",
+  "applied_comments": [
+    {
+      "id": 3091451770,
+      "path": "SoDoIt/Views/TodoList/TodoListView.swift",
+      "line": 34,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "SmartFilterBar onSelect에서 withAnimation 제거 (선언적 일관화)"
+    },
+    {
+      "id": 3091451779,
+      "path": "SoDoIt/Views/TodoList/TodoListView.swift",
+      "line": 45,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "CategoryFilterBar onSelect에서 withAnimation 제거"
+    },
+    {
+      "id": 3091451780,
+      "path": "SoDoIt/Views/TodoList/TodoListView.swift",
+      "line": 71,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": ".animation 트리거에 filterCategory?.objectID 추가"
+    }
+  ],
+  "skipped_comments": [],
+  "history": [
+    {
+      "applied_at": "2026-04-16T16:45:00Z",
+      "commit": "697c784",
+      "reviewer_filter": "haansohee",
+      "applied_count": 2,
+      "skipped_count": 0,
+      "summary": "Reduce Motion 대응 + AppAnimation enum 추출 (3개 파일에 적용)"
+    }
+  ]
+}

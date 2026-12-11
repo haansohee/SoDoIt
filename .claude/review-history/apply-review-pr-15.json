@@ -1,0 +1,41 @@
+{
+  "pr_number": 15,
+  "repo": "haansohee/SoDoIt",
+  "last_applied_at": "2026-04-10T09:00:00Z",
+  "reviewer_filter": "Copilot",
+  "applied_comments": [
+    {
+      "id": 3062884798,
+      "path": "SoDoIt/ViewModels/Stats/StatsViewModel.swift",
+      "line": 28,
+      "verdict": "AGREE",
+      "summary": "completionRate 계산에 completedCount 활용하여 0 클램핑 일관성 확보"
+    }
+  ],
+  "skipped_comments": [
+    {
+      "id": 3062884818,
+      "path": "SoDoIt/Views/Stats/Components/CompletionRateChart.swift",
+      "line": 14,
+      "verdict": "SKIP",
+      "reason": "이전 gemini-code-assist 리뷰 반영에서 이미 적용 완료"
+    },
+    {
+      "id": 3062884832,
+      "path": "SoDoIt/Views/Stats/Components/CompletionRateChart.swift",
+      "line": 26,
+      "verdict": "SKIP",
+      "reason": "completionRate가 내부 계산 프로퍼티로 변경되어 항상 0...1 범위 보장"
+    }
+  ],
+  "commit_sha": "e17d394",
+  "history": [
+    {
+      "applied_at": "2026-04-10T08:00:00Z",
+      "reviewer_filter": "gemini-code-assist",
+      "applied_count": 4,
+      "skipped_count": 2,
+      "commit_sha": "c6e6521"
+    }
+  ]
+}

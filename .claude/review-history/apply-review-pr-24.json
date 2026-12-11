@@ -1,0 +1,20 @@
+{
+  "pr_number": 24,
+  "repo": "haansohee/SoDoIt",
+  "branch": "feature/app-icon",
+  "last_applied_at": "2026-05-11T07:00:00Z",
+  "last_applied_commit": "37f2abe",
+  "reviewer_filter": "gemini-code-assist",
+  "applied_comments": [
+    {
+      "id": 3216821791,
+      "path": "SoDoIt/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "line": 28,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "iOS 18 tinted 모드는 알파 채널 기반이므로 opaque 이미지 연결 시 단색 사각형 위험. tinted 항목의 filename 제거하여 시스템 자동 생성에 위임 (reply id: 3216848648)"
+    }
+  ],
+  "skipped_comments": [],
+  "history": []
+}

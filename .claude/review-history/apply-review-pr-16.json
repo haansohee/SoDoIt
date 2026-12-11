@@ -1,0 +1,75 @@
+{
+  "pr_number": 16,
+  "repo": "haansohee/SoDoIt",
+  "branch": "feature/empty-state-views",
+  "last_applied_at": "2026-04-14T19:30:00Z",
+  "last_applied_commit": "be7e299",
+  "reviewer_filter": "Copilot",
+  "applied_comments": [
+    {
+      "id": 3078145508,
+      "path": "SoDoIt/Views/Settings/SettingsView.swift",
+      "line": 79,
+      "verdict": "PARTIAL",
+      "category": "CODE_CHANGE",
+      "summary": "Link URL force unwrap 제거, if let 조건부 렌더링"
+    },
+    {
+      "id": 3078145532,
+      "path": "SoDoIt/Views/Stats/Components/PriorityDistributionChart.swift",
+      "line": 62,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "빈 상태 SF Symbol에 accessibilityHidden(true) 적용"
+    },
+    {
+      "id": 3078145569,
+      "path": "SoDoIt/ViewModels/Settings/SettingsViewModel.swift",
+      "line": 26,
+      "verdict": "AGREE",
+      "category": "STYLE",
+      "summary": "Logger subsystem을 Bundle.main.bundleIdentifier ?? 패턴으로 통일"
+    }
+  ],
+  "skipped_comments": [
+    {
+      "id": 3078145404,
+      "path": "SoDoIt/Services/Repository/TodoRepository.swift",
+      "line": 85,
+      "verdict": "DISAGREE",
+      "reason": "false positive - iOS 26.2 SDK에서 빌드 성공, Core Data auto-gen이 이 할당을 지원"
+    },
+    {
+      "id": 3078145448,
+      "path": "SoDoIt/Services/Repository/CategoryRepository.swift",
+      "line": 66,
+      "verdict": "DISAGREE",
+      "reason": "false positive (동일 사유)"
+    },
+    {
+      "id": 3078145481,
+      "path": "SoDoIt/ViewModels/Settings/SettingsViewModel.swift",
+      "line": null,
+      "verdict": "SKIP",
+      "reason": "gemini-code-assist 세션에서 이미 ResetError enum 삭제됨"
+    }
+  ],
+  "history": [
+    {
+      "applied_at": "2026-04-14T19:17:00Z",
+      "commit": "97eaf78",
+      "reviewer_filter": "haansohee",
+      "applied_count": 2,
+      "skipped_count": 2,
+      "summary": "SettingsViewModel convenience init(preview:) 추가 + EmptyStateView 버튼스타일 하드코딩 제거"
+    },
+    {
+      "applied_at": "2026-04-14T19:25:00Z",
+      "commit": "6aa69f5",
+      "reviewer_filter": "gemini-code-assist",
+      "applied_count": 4,
+      "skipped_count": 0,
+      "summary": "resetAllData async 전환 + batch delete rollback 제거 + ResetError 삭제"
+    }
+  ]
+}

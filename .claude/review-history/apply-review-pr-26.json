@@ -1,0 +1,28 @@
+{
+  "pr_number": 26,
+  "repo": "haansohee/SoDoIt",
+  "branch": "docs/support-and-privacy-pages",
+  "last_applied_at": "2026-05-11T08:30:00Z",
+  "last_applied_commit": "59b362d",
+  "reviewer_filter": "gemini-code-assist",
+  "applied_comments": [
+    {
+      "id": 3217163265,
+      "path": "docs/index.html",
+      "line": 153,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "지원 페이지의 문의 이메일을 wnsgur9137@icloud.com → balobonae@gmail.com (SettingsView와 동일)으로 통일 (reply id: 3217215127)"
+    },
+    {
+      "id": 3217163272,
+      "path": "docs/privacy.html",
+      "line": 165,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "개인정보 처리방침 문의처 이메일도 동일하게 통일 (reply id: 3217215256)"
+    }
+  ],
+  "skipped_comments": [],
+  "history": []
+}

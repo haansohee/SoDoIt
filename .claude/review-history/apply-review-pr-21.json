@@ -1,0 +1,46 @@
+{
+  "pr_number": 21,
+  "repo": "haansohee/SoDoIt",
+  "branch": "feature/accent-color",
+  "last_applied_at": "2026-05-08T09:30:00Z",
+  "last_applied_commit": "ed49453",
+  "reviewer_filter": "Copilot",
+  "applied_comments": [
+    {
+      "id": 3207638038,
+      "path": "SoDoIt/Extensions/Font+Pretendard.swift",
+      "line": 15,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "CTFontManagerRegisterFontsForURL 반환값/CFError 확인 + 번들 누락 시 assertionFailure + didRegister 플래그로 idempotent (reply id: 3207710449)"
+    },
+    {
+      "id": 3207638094,
+      "path": "SoDoItWidget/Font+Pretendard.swift",
+      "line": 18,
+      "verdict": "AGREE",
+      "category": "CODE_CHANGE",
+      "summary": "위와 동일한 변경을 위젯 사본에 적용 (reply id: 3207710576)"
+    }
+  ],
+  "skipped_comments": [
+    {
+      "id": 3207637974,
+      "path": "SoDoItWidget/TodoWidgetEntryView.swift",
+      "line": 81,
+      "verdict": "SKIP",
+      "category": "CODE_CHANGE",
+      "summary": "U+FFFD 인코딩 이슈 — 직전 커밋 e47c818에서 gemini 리뷰 반영하며 이미 수정 완료 (reply id: 3207710318)"
+    }
+  ],
+  "history": [
+    {
+      "applied_at": "2026-05-08T09:15:37Z",
+      "commit": "e47c818",
+      "reviewer_filter": "gemini-code-assist",
+      "applied_count": 2,
+      "skipped_count": 0,
+      "summary": "TodoWidgetEntryView 인코딩 정정 + Font+Pretendard 위젯 사본에 NOTE 주석 추가"
+    }
+  ]
+}
